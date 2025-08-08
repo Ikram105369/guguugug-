@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Conditional Statements</title>
+</head>
+
+<body>
+    <h1 id="result"></h1>
+    <script>
+        var marks = 72;
+        if (marks < 70) {
+            document.getElementById("result").innerHTML = "You did not pass this test";
+        } else if (marks >= 70 && marks < 80) {
+            document.getElementById("result").innerHTML = "You passed this test";
+        } else {
+            document.getElementById("result").innerHTML = "You passed with distinction";
+        }
+        </script>
+    </body>
+
+    </html>
